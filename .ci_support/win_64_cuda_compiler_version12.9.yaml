@@ -9,7 +9,9 @@ cuda_compiler:
 cuda_compiler_version:
 - '12.9'
 cxx_compiler:
-- vs2022
+- vs
+cxx_compiler_version:
+- '2022'
 is_freethreading:
 - false
 - false
@@ -17,6 +19,7 @@ is_freethreading:
 - false
 - true
 - false
+- true
 numpy:
 - '2'
 pin_run_as_build:
@@ -30,6 +33,7 @@ python:
 - 3.14.* *_cp314
 - 3.14.* *_cp314t
 - 3.15.* *_cp315
+- 3.15.* *_cp315t
 target_platform:
 - win-64
 zip_keys:
